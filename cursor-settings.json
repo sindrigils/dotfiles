@@ -1,0 +1,80 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.suggestSelection": "first",
+    "security.workspace.trust.untrustedFiles": "open",
+    "explorer.confirmDragAndDrop": false,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "[jsonc]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[html]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.formatOnSaveMode": "file",
+    "editor.formatOnSave": true,
+    "[typescriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.formatOnPaste": false,
+    "[python]": {
+      "editor.defaultFormatter": "charliermarsh.ruff",
+      "editor.formatOnSave": true,
+      "editor.formatOnType": true,
+      "editor.codeActionsOnSave": {
+        "source.organizeImports": "never",
+        "source.fixAll": "always",
+        "source.fixAll.ruff": "always"
+      }
+    },
+    "eslint.format.enable": true,
+    "prettier.singleQuote": true,
+    "python.formatting.provider": "black",
+    "python.linting.enabled": true,
+    "python.linting.pylintArgs": [
+      "--load-plugins=pylint_django",
+      "--errors-only"
+    ],
+    "editor.accessibilitySupport": "off",
+    "explorer.confirmDelete": false,
+    "editor.inlineSuggest.enabled": true,
+    "terminal.integrated.persistentSessionScrollback": 1000000,
+    "terminal.integrated.scrollback": 1000000,
+    "editor.tabSize": 4,
+    "editor.lineNumbers": "relative",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.extraPaths": [],
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "cursorpyright.analysis.autoImportCompletions": true,
+    "git.openRepositoryInParentFolders": "never",
+    "editor.minimap.enabled": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "terminal.integrated.env.osx": {},
+    "cSpell.userWords": ["traveller"],
+    "workbench.colorTheme": "Default Dark Modern",
+    "files.autoSave": "afterDelay",
+    "claude-code.selectedModel": "default",
+    "vim.useSystemClipboard": true,
+    "claudeCode.preferredLocation": "panel",
+    "vim.insertModeKeyBindings": [
+      {
+        "before": ["j", "k"],
+        "after": ["<Esc>"]
+      }
+    ]
+  }
